@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Skincare Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>My Skincare Routine</h1>
+
+    <label for="dateInput">Choose Date:</label>
+    <input type="date" id="dateInput">
+
+    <div class="section">
+        <h2>☀️ Morning Routine</h2>
+        <ul id="morningList"></ul>
+
+        <input id="morningInput" placeholder="Add product...">
+        <button onclick="addItem('morning')">Add</button>
+    </div>
+
+    <div class="section">
+        <h2>🌙 Night Routine</h2>
+        <ul id="nightList"></ul>
+
+        <input id="nightInput" placeholder="Add product...">
+        <button onclick="addItem('night')">Add</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
